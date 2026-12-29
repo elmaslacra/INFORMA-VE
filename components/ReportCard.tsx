@@ -45,13 +45,16 @@ export default function ReportCard({
   }
 
   return (
-    <article>
+    <article className="report-card">
+      <p className="report-service"><ServiceIcon service={report.service} /> {serviceDetails[report.service].label}</p>
       <h3>{report.title ?? report.sector}</h3>
       {report.title && <p>Sector: {report.sector}</p>}
       <p>{report.municipality}, {report.state}</p>
-      <p className="report-service"><ServiceIcon service={report.service} /> {serviceDetails[report.service].label}</p>
-      <p>Apertura: {report.hour}</p>
-      <p><strong>Estado:</strong> {report.status === "resuelto" ? "Resuelta" : "Abierta"}</p>
+      <dl className="report-facts">
+        <div><dt>Apertura</dt><dd>{report.hour}</dd></div>
+        <div><dt>Estado</dt><dd>{report.status === "resuelto" ? "Resuelta" : "Abierta"}</dd></div>
+      </dl>
+      {report.description && <p>{report.description}</p>}
       {report.status !== "resuelto" && (
         <div className="report-participation">
           {report.service === "luz" && (
@@ -68,7 +71,7 @@ export default function ReportCard({
                 <p id="restoration-time-help">Indica la fecha y hora aproximadas de Venezuela.</p>
               </>
             )}
-            <button type="submit" disabled={pending !== null || confirmed}>
+            <button type="submit" className="map-primary" disabled={pending !== null || confirmed}>
               {pending === "confirm" ? "Guardando…" : confirmed ? "Confirmación registrada" : "Confirmar restablecimiento"}
             </button>
             <button type="submit" value="author_close" disabled={pending !== null}>
@@ -79,9 +82,6 @@ export default function ReportCard({
       )}
       {error && <p role="alert">{error}</p>}
 
-      {report.description && (
-        <p>{report.description}</p>
-      )}
     </article>
   );
 }

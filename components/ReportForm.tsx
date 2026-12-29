@@ -122,10 +122,16 @@ export default function ReportForm({ onSubmit, location }: Props) {
         </>
       )}
 
-      <label htmlFor="state">Estado o entidad federal</label>
-      <input id="state" readOnly value={currentLookup?.area?.state ?? ""} aria-describedby="report-location-help" />
-      <label htmlFor="municipality">Municipio</label>
-      <input id="municipality" readOnly value={currentLookup?.area?.municipality ?? ""} aria-describedby="report-location-help" />
+      <div className="report-location">
+        <div>
+          <label htmlFor="state">Estado o entidad federal</label>
+          <input id="state" readOnly value={currentLookup?.area?.state ?? ""} aria-describedby="report-location-help" />
+        </div>
+        <div>
+          <label htmlFor="municipality">Municipio</label>
+          <input id="municipality" readOnly value={currentLookup?.area?.municipality ?? ""} aria-describedby="report-location-help" />
+        </div>
+      </div>
       <p id="report-location-help" role="status">
         {offline ? "Sin conexión. Vuelve a conectarte para publicar." :
           !currentLookup ? "Identificando estado y municipio…" :
@@ -169,7 +175,7 @@ export default function ReportForm({ onSubmit, location }: Props) {
       )}
       <div ref={turnstile} />
       {error && <p role="alert">{error}</p>}
-      <button type="submit" disabled={!canSubmit}>
+      <button type="submit" className="map-primary" disabled={!canSubmit}>
         {pending ? "Enviando…" : isComplaint ? "Enviar denuncia" : "Publicar incidencia"}
       </button>
     </form>

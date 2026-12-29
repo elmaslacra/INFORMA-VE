@@ -21,7 +21,7 @@ export default function ServiceFilters({
   onChange,
 }: Props) {
   return (
-    <nav className="filters">
+    <nav className="filters" aria-label="Filtrar por servicio">
       {filters.map((item) => (
         <button
           key={item.value}

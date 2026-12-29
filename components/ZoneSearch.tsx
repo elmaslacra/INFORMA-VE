@@ -108,10 +108,13 @@ export default function ZoneSearch({ reports, center, onSelect }: {
         event.preventDefault();
         if (open && suggestions[0]) choose(suggestions[0]);
       }}>
-      <input type="search" aria-label="Buscar estado, municipio o sector"
-        placeholder="Buscar estado, municipio o sector"
-        autoComplete="off" value={query} onFocus={() => setOpen(true)}
-        onChange={(event) => { setQuery(event.target.value); setOpen(true); }} />
+      <div className="zone-search-field">
+        <span className="zone-search-icon" aria-hidden="true" />
+        <input type="search" aria-label="Buscar estado, municipio o sector"
+          placeholder="Buscar estado, municipio o sector"
+          autoComplete="off" value={query} onFocus={() => setOpen(true)}
+          onChange={(event) => { setQuery(event.target.value); setOpen(true); }} />
+      </div>
       {open && (
         <ul className="zone-results" aria-label="Zonas cercanas al centro del mapa">
           {matches.length === 0 && <li role="status">No encontramos esa zona. Puedes ubicarla directamente en el mapa.</li>}
