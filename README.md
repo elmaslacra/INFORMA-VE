@@ -17,7 +17,7 @@ npm run dev
 npm run build
 ```
 
-La instalación necesita la configuración de Supabase que describe el manual de mantenimiento. Usa el proyecto aislado Informa VE Pruebas para datos ficticios. Vercel protege las vistas previas con autenticación. La activación de escritura y del panel depende de credenciales de servidor. No guardes valores de credenciales en el repositorio.
+La única web operativa de referencia es [Informa VE](https://informa-ve.vercel.app/). Trabajamos sobre la rama main y el proyecto Supabase Informa VE. No publiques registros ficticios ni guardes secretos en Git. Consulta los manuales de mantenimiento y administración.
 
 ## Manuales
 

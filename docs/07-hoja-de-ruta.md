@@ -1,16 +1,14 @@
 # Hoja de ruta
 
-## Estado de la beta interna
+## Estado actual
 
-La rama feature/beta-interna contiene persistencia y cierre colaborativo, reloj de Caracas, mapa vectorial con agrupación y alternativa ligera, interfaz responsive, historial reciente, manifiesto PWA y panel de moderación. La base gratuita Informa VE Pruebas separa los datos ficticios de la base principal. El sitio principal sigue sirviendo el prototipo. Las decisiones de diseño y el estilo Liberty se pueden ajustar con el fundador después de probar la vista interna.
+La web oficial se mantiene en main y conserva el historial privado.
 
-## Prioridad 1 · Validación previa a la beta pública
+## Prioridad 1 · Continuidad
 
-1. Comprueba en Vercel que la credencial de servidor del proyecto aislado está aplicada a la rama interna. Configura la contraseña del panel y vuelve a desplegar.
-2. Publica pruebas identificadas de los tres servicios, recarga y abre la vista en otro contexto autorizado. Confirma la permanencia y comprueba que el mismo navegador no suma dos votos.
-3. Completa el cierre con tres perfiles y verifica el reloj al cambiar de minuto, duración, filtros, agrupación, reversión de moderación y acceso administrativo.
-4. Haz pruebas reales en Android y iOS y en conexión lenta. Comprueba el mapa ligero y la opción de instalación. El manifiesto no incluye sincronización ni un modo sin conexión.
-5. Actualiza el lockfile, añade paginación al historial y valida los permisos y la política de privacidad en el entorno que se vaya a publicar.
+1. Verificar el mapa, el buscador y la consulta de incidencias tras cada cambio.
+2. Revisar copias y restauración antes de modificar PostgreSQL.
+3. Mantener aplazados Arrakis y el doble factor hasta la autorización del responsable.
 
 ## Prioridad 2 · Preparación del lanzamiento
 

@@ -2,7 +2,7 @@
 
 ## Capas y decisiones
 
-Next.js App Router aloja la interfaz y las rutas de servidor en Vercel. React mantiene el filtro, la selección y el estado del formulario. TypeScript define los contratos que comparten tarjetas, formulario y mapa. PostgreSQL decide el estado final de una incidencia para que dos solicitudes simultáneas no dependan del orden de llegada al navegador. Supabase expone la API de PostgreSQL y aplica las políticas de fila. Esta arquitectura mantiene la interfaz y el backend en un repositorio pequeño y permite separar la base de pruebas.
+Next.js App Router aloja la interfaz y las rutas de servidor en Vercel. React mantiene el filtro, la selección y el estado del formulario. TypeScript define los contratos que comparten tarjetas, formulario y mapa. PostgreSQL decide el estado final de una incidencia para que dos solicitudes simultáneas no dependan del orden de llegada al navegador. Supabase expone la API de PostgreSQL y aplica las políticas de fila. Esta arquitectura mantiene la interfaz y el backend en un repositorio pequeño.
 
 ```mermaid
 flowchart TD

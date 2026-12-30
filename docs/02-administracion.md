@@ -2,7 +2,7 @@
 
 ## Activar y acceder
 
-El panel está en /admin dentro de la vista previa protegida. Inicia sesión primero con Vercel. Ante la segunda solicitud de credenciales, el usuario es admin y la contraseña corresponde a INFORMA_ADMIN_PASSWORD. La variable debe ser sensible, exclusiva de servidor y estar limitada a Preview y feature/beta-interna. Usa como mínimo 24 caracteres y una contraseña aleatoria procedente de tu gestor. Tras modificarla, vuelve a desplegar la vista previa. Si el panel dice Administración sin configurar, revisa esa variable. Si la consulta devuelve error, revisa que el despliegue use la clave de servidor del proyecto aislado y que la migración de moderación se haya aplicado.
+La activación de Arrakis y la inscripción de doble factor están aplazadas. La revisión histórica 0719ac8d conserva el código, las migraciones, los procedimientos de recuperación y la guía de acceso. Para leerla sin cambiar de rama usa `git show 0719ac8d:docs/arrakis.md`. Trata las instrucciones como material histórico. Antes de activar el panel hay que adaptar las restricciones de entorno, revisar permisos, registrar un operador autorizado y verificar su segundo factor en el proyecto principal. No reutilices credenciales ni enlaces antiguos. Las acciones siguientes describen la moderación anterior.
 
 ## Revisar y moderar
 
