@@ -39,13 +39,12 @@ export default function VenezuelaClock() {
 
   return (
     <aside className="venezuela-clock" aria-label="Hora de Venezuela">
-      <strong>Hora de Venezuela</strong>
-      {now && (
+      {now ? (
         <time dateTime={now.toISOString()}>
-          <span>{dateFormat.format(now)}</span>
           <b>{timeFormat.format(now)}</b>
+          <span><strong>Hora de Venezuela</strong><small>{dateFormat.format(now)}</small></span>
         </time>
-      )}
+      ) : <strong>Hora de Venezuela</strong>}
     </aside>
   );
 }

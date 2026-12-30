@@ -106,10 +106,16 @@ export default function ReportForm({
         </>
       )}
 
-      <label htmlFor="state">Estado o entidad federal</label>
-      <input id="state" readOnly value={currentLookup?.area?.state ?? ""} aria-describedby="report-location-help" />
-      <label htmlFor="municipality">Municipio</label>
-      <input id="municipality" readOnly value={currentLookup?.area?.municipality ?? ""} aria-describedby="report-location-help" />
+      <div className="report-location">
+        <div>
+          <label htmlFor="state">Estado o entidad federal</label>
+          <input id="state" readOnly value={currentLookup?.area?.state ?? ""} aria-describedby="report-location-help" />
+        </div>
+        <div>
+          <label htmlFor="municipality">Municipio</label>
+          <input id="municipality" readOnly value={currentLookup?.area?.municipality ?? ""} aria-describedby="report-location-help" />
+        </div>
+      </div>
       <p id="report-location-help" role="status">
         {!currentLookup ? "Identificando estado y municipio…" :
           currentLookup.error ?? "Toca otro punto del mapa para cambiar la ubicación."}
@@ -144,7 +150,7 @@ export default function ReportForm({
 
       {isComplaint && <p>Tu denuncia se revisará antes de aparecer en el mapa.</p>}
       {error && <p role="alert">{error}</p>}
-      <button type="submit" disabled={!canSubmit}>
+      <button type="submit" className="map-primary" disabled={!canSubmit}>
         {pending ? "Enviando…" : isComplaint ? "Enviar denuncia" : "Publicar incidencia"}
       </button>
     </form>
